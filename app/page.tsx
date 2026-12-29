@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Contact from './contact';
 import { Arrow, ProjectArt, ProjectImage } from './components';
-import { profile, projects } from './projects';
+import { animatedSites, profile, projects } from './projects';
 
 const services = [
   ['Full-stack applications', 'Replace manual handoffs and disconnected tools with an application that connects the interface, business rules and data.'],
@@ -60,6 +60,55 @@ export default function Home() {
         </div>
       </article>)}</div>
     </section>
+
+    <section id="landing-pages" className="section landing-showcase"><div className="shell">
+      <header className="section-header">
+        <div><p className="eyebrow">Animated landing pages</p><h2>Motion-led web builds</h2></div>
+        <p>Cinematic, interactive brand landing pages built with scroll choreography and custom art direction. Click any preview to visit the live site.</p>
+      </header>
+      <div className={animatedSites.length === 1 ? 'landing-grid is-single' : 'landing-grid'}>
+        {animatedSites.map((site, index) => {
+          const host = site.liveUrl.replace(/^https?:\/\//, '').replace(/\/$/, '');
+          return <article key={site.slug} className="landing-card">
+            <a
+              href={site.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="landing-preview"
+              aria-label={`Visit the live ${site.name} animated landing page (opens in a new tab)`}
+            >
+              <span className="browser-chrome" aria-hidden="true">
+                <span className="browser-dots"><i /><i /><i /></span>
+                <span className="browser-url">{host}</span>
+                <span className="browser-open">Live <Arrow diagonal /></span>
+              </span>
+              <div className="landing-screen">
+                <ProjectImage media={site.media} />
+              </div>
+            </a>
+            <div className="landing-body">
+              <div className="landing-meta">
+                <span className="landing-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+                <p className="eyebrow">{site.industry}</p>
+              </div>
+              <h3>
+                <a href={site.liveUrl} target="_blank" rel="noopener noreferrer">{site.name}</a>
+              </h3>
+              <p className="landing-tagline">{site.tagline}</p>
+              <p className="landing-desc">{site.description}</p>
+              <ul className="landing-tags" aria-label={`${site.name} highlights`}>
+                {site.highlights.map(item => <li key={item}>{item}</li>)}
+              </ul>
+              <div className="landing-actions">
+                <a className="button button-dark" href={site.liveUrl} target="_blank" rel="noopener noreferrer">
+                  Visit live site <Arrow diagonal />
+                </a>
+              </div>
+            </div>
+          </article>;
+        })}
+      </div>
+    </div></section>
 
     <section id="services" className="section dark"><div className="shell">
       <header className="section-header"><div><p className="eyebrow">Services</p><h2>What I can build</h2></div><p>Bring me a product idea, an integration that needs to work, or an application that needs to improve.</p></header>

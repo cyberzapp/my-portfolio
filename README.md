@@ -25,6 +25,16 @@ I work with founders and agencies to turn a product brief into a working applica
 
 Each case study shows the product decisions, the implementation, and what was verified.
 
+## Animated landing pages
+
+Dedicated showcase of motion-led, interactive brand landing pages built with scroll choreography and custom art direction:
+
+| Site | Preview & what I built |
+| --- | --- |
+| [**Swoxpo**](https://swoxpo.surge.sh) | Flagship landing page for a Gen-Z student everyday & travel bag brand — seamless studio-grey hero with scroll parallax, sliding pill nav, word-by-word scroll manifesto, interactive shell-anatomy hotspots, Campus/Travel filter, quick-view spec modal, and live bag drawer. ([Visit live site](https://swoxpo.surge.sh)) |
+
+More animated brand builds will be added here and on the portfolio’s dedicated [**Animated Landing Pages**](https://sumandas-dev.web.app/#landing-pages) section.
+
 ## Start a project
 
 Share **who it’s for, what’s already built, and what you want to ship first**. I’ll help you define a first release that focuses on the workflow users need most.
@@ -43,7 +53,7 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:3000. Edit the project records in `app/projects.ts`, homepage copy in `app/page.tsx`, and styling in `app/globals.css`. The optimized project assets are included. Regenerating them requires the original audited source images and the isolated Orbity captures. Running and deploying the site do not require those originals.
+Open http://localhost:3000. Edit the project records and `animatedSites` landing page showcase in `app/projects.ts`, homepage copy in `app/page.tsx`, and styling in `app/globals.css`. The optimized project assets are included. Regenerating them requires the original audited source images and the isolated Orbity captures. Running and deploying the site do not require those originals.
 
 ## Verify the export
 

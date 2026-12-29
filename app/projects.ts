@@ -106,6 +106,37 @@ export const projects: readonly Project[] = [
   },
 ];
 
+export type AnimatedSite = {
+  slug: string;
+  name: string;
+  industry: string;
+  tagline: string;
+  description: string;
+  liveUrl: string;
+  highlights: readonly string[];
+  media: Media;
+};
+
+export const animatedSites: readonly AnimatedSite[] = [
+  {
+    slug: 'swoxpo',
+    name: 'Swoxpo',
+    industry: 'Gen-Z Student & Travel Bags',
+    tagline: 'Editorial scroll-driven flagship storefront',
+    description:
+      'Seamless studio-grey hero with scroll parallax, sliding pill navigation, word-by-word scroll manifesto, interactive shell-anatomy pins, campus/travel lineup filtering, quick-view specs, and a live bag drawer.',
+    liveUrl: 'https://swoxpo.surge.sh',
+    highlights: ['Scroll Manifesto', 'Anatomy Hotspots', 'Live Bag Drawer', 'Bespoke Studio Art'],
+    media: {
+      file: 'swoxpo-preview',
+      alt: 'Swoxpo animated landing page hero showing a matte-black roll-top backpack and Carry Further display typography',
+      caption: 'Swoxpo animated landing page live on Surge',
+      width: 1440,
+      height: 900,
+    },
+  },
+];
+
 export const profile = {
   name: 'Suman Das',
   email: 'suman@breathy.in',

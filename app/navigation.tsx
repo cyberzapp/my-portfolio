@@ -5,7 +5,7 @@ import { useState } from 'react';
 
 export default function Navigation() {
   const [open, setOpen] = useState(false);
-  const links = [['Work', '/#work'], ['Services', '/#services'], ['About', '/#about'], ['Contact', '/#contact']];
+  const links = [['Work', '/#work'], ['Landing pages', '/#landing-pages'], ['Services', '/#services'], ['About', '/#about'], ['Contact', '/#contact']];
   return <header className="site-header"><div className="shell header-inner">
     <Link href="/" className="wordmark" onClick={() => setOpen(false)}>Suman Das<span>.</span></Link>
     <button type="button" className="menu-toggle" aria-controls="main-nav" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? 'Close' : 'Menu'}</button>

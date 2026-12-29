@@ -1,5 +1,4 @@
 import { access, readdir, readFile } from 'node:fs/promises';
-import { join } from 'node:path';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 
@@ -26,6 +25,6 @@ for (const route of pages) {
 test('published assets fit the static media budget', async () => {
   const directory = new URL('media/',root);
   const names = await readdir(directory);
-  const bytes = await Promise.all(names.map(name => readFile(join(directory.pathname,name))));
+  const bytes = await Promise.all(names.map(name => readFile(new URL(name, directory))));
   assert(bytes.reduce((total, image) => total + image.length, 0) < 600_000);
 });
