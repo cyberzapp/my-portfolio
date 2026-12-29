@@ -31,7 +31,7 @@ Dedicated showcase of motion-led, interactive brand landing pages built with scr
 
 | Site | Preview & what I built |
 | --- | --- |
-| [**Swoxpo**](https://swoxpo.surge.sh) | Flagship landing page for a Gen-Z student everyday & travel bag brand — seamless studio-grey hero with scroll parallax, sliding pill nav, word-by-word scroll manifesto, interactive shell-anatomy hotspots, Campus/Travel filter, quick-view spec modal, and live bag drawer. ([Visit live site](https://swoxpo.surge.sh)) |
+| [**Swoxpo**](https://swoxpo.surge.sh) | High-energy Gen-Z flagship landing page for a student everyday & travel bag brand — color-flood clip-path hero slider (Acid Volt, Hyper Cobalt, Signal Orange, Cyber Violet), 3D pointer-tilting bag stage, opposing scroll-driven kinetic tapes, interactive Pack Builder loadout simulator, sticky stacking lookbook deck, X-Ray shell anatomy hotspots, and live bag drawer. ([Visit live site](https://swoxpo.surge.sh)) |
 
 More animated brand builds will be added here and on the portfolio’s dedicated [**Animated Landing Pages**](https://sumandas-dev.web.app/#landing-pages) section.
 
